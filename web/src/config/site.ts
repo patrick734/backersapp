@@ -15,7 +15,7 @@ export const SITE = {
     backers: "0x6CA94e8e47A971557BEfb7090DA3205AEA928EA9" as `0x${string}` | "",
     feeVault: "0xa3e6cfA9Ec501FccFcdC53d447018f86326dBC62" as `0x${string}` | "",
     /** The $BACK token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x7efb382c9a461e51833b33629e9caed82f6b91c2" as `0x${string}` | "",
   },
   /** Block Backers was deployed at. */
   deployBlock: 20170462,
